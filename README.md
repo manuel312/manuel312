@@ -1,6 +1,6 @@
 <h1 align="center">¡Hola! Soy Manuel Santiago Jiménez Londoño 👋</h1>
 <p align="center">
-  Estudiante de Ingeniería de Sistemas y desarrollador de software enfocado en desarrollo web, backend y análisis de datos.
+  Estudiante de Ingeniería de Sistemas y desarrollador de software enfocado en desarrollo web, backend y aprendiendo poco a poco IA.
 </p>
 
 ---
