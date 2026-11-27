@@ -1,6 +1,9 @@
-<h1 align="center">¡Hola! Soy Manuel Santiago Jiménez Londoño 👋</h1>
 <p align="center">
-  Estudiante de Ingeniería de Sistemas y desarrollador de software enfocado en desarrollo web, backend y análisis de datos.
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=180&section=header&text=Manuel%20Santiago&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ingenier%C3%ADa%20de%20Sistemas%20%7C%20Desarrollo%20de%20Software&descAlignY=62&descSize=16" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Python+%7C+JavaScript+%7C+TypeScript+%7C+Java;React+%7C+Django+%7C+Pandas+%7C+NumPy;Aprendiendo+Docker+y+PostgreSQL" alt="Typing SVG" />
 </p>
 
 ---
@@ -9,7 +12,7 @@
 - 🔭 Actualmente desarrollando proyectos con **Python, JavaScript y Java**.
 - 🌱 Aprendiendo y profundizando en **Docker** y **PostgreSQL**.
 - 💻 Me gusta construir soluciones prácticas que resuelvan problemas reales.
-- 📫 Contáctame en: **[tu-correo@ejemplo.com]**
+- 📫 Contáctame en: **[manuelsantiagolondono45@gmail.com]**
 
 ---
 
